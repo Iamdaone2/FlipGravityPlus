@@ -8,7 +8,7 @@ FlipGravity+ is a 2D platformer puzzle game made in Unity where the player can't
 - Press **F** to flip gravity
 - Interact with crates by pushing them
 - Step or place crates on **pressure plates** to open **doors**
-- Reach the end of the level to win!
+- Reach the end of the level to win
 
 There is no jumping.
 
@@ -19,10 +19,6 @@ There is no jumping.
 - Pressure plates that control doors
 - A short 3-level introduction/tutorial with the further levels being the actual gameplay
 
-
-![FlipGravity+ Screenshot](https://ibb.co/67YYpGyN)
-
-> *(Replace the link above with a screenshot image after uploading it to GitHub or an image host)*
 
 ## Built With
 
